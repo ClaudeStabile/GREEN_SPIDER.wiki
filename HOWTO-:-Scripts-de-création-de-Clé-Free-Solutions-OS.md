@@ -12,7 +12,7 @@ Attention : uniquement les clés Sandisk USB 3.1 UltraFit 32GB fonctionnent corr
 
 Lancer l'un ou l'autre en mode sudo exemple ci-après
 
-
+![](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4609-102-1-7503/screenshot2.png)
 
 
 
