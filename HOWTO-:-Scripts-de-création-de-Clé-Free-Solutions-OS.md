@@ -19,4 +19,4 @@ Bien attendre le méssage final : "**Votre clé Bootable Free-Solutions OS est p
 Pour booter USB vous pouvez consulter ce document : 
 https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/3815-102-2-4840/LettreFS_avec_clef.pdf
 
-## **Si vous n'êtes pas à l'aise avec ce type de commandes, songez à nous acheter une clé !**
+### ## **Si vous n'êtes pas à l'aise avec ce type de commandes, songez à nous acheter une clé !**
