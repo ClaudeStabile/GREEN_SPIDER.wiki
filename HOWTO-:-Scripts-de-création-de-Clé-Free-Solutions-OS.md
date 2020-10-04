@@ -7,7 +7,7 @@ Si vous n'êtes pas à l'aise avec Linux et le terminal, songez à acheter une c
 * KdeCreateFSKey.sh
 
 Attention : uniquement les clés Sandisk USB 3.1 UltraFit 32GB fonctionnent correctement. Veuillez si possible vous munir de ce modèle pour un résultat correct. Une sandisk Ultrafit de plus de 32GB fera aussi l'affaire mais seul 32GB seront utilisé
-!https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4555-102-2-7506/20201004_142249.jpg
+![Sandisk UltraFit 32GB USB 3.1](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4555-102-2-7506/20201004_142249.jpg)
 
 ### Utilisation 
 
