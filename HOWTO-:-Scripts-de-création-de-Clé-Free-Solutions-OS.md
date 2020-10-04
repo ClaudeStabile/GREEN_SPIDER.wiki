@@ -16,8 +16,7 @@ Lancer l'un ou l'autre en mode sudo exemple ci-après
 
 ### Boot et démarrage USB
 Bien attendre le méssage final : "**Votre clé Bootable Free-Solutions OS est prête à être booté !!! ENJOY**"
-Pour booter USB vous pouvez consulter ce document : https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/3815-102-2-4840/LettreFS_avec_clef.pdf
+Pour booter USB vous pouvez consulter ce document : 
+https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/3815-102-2-4840/LettreFS_avec_clef.pdf
 
-
-
-
+## **Si vous n'êtes pas à l'aise avec ce type de commandes, songez à nous acheter une clé !**
