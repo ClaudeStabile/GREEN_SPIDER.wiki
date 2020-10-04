@@ -1,0 +1,19 @@
+### Description 
+
+Les scripts proposés permettent de vous créer une clé Free-Solutions à partir d'un Linux debian based Ubuntu, kubuntu, debian etc...
+Il y a 2 scripts l'un pure bash l'autre kde avec boites de dialogues. Ces scripts ne font que fabriquer un clé à partir de l'image .dd.gz Free-Solutions OS. L'utilisation est à vos risques et périls
+Si vous n'êtes pas à l'aise avec Linux et le terminal, songez à acheter une clé Fre-Solutions ici : https://www.free-solutions.ch
+* CreateFSKey.sh
+* KdeCreateFSKey.sh
+
+Attention : uniquement les clés Sandisk USB 3.1 UltraFit 32GB fonctionnent correctement. Veuillez si possible vous munir de ce modèle pour un résultat correct. Une sandisk Ultrafit de plus de 32GB fera aussi l'affaire mais seul 32GB seront utilisé
+
+### Utilisation 
+
+Lancer l'un ou l'autre en mode sudo exemple ci-après
+
+
+
+
+
+
