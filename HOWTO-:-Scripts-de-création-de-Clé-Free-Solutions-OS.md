@@ -13,7 +13,7 @@ Attention : uniquement les clés [Sandisk Ultrafit 32GB - USB 3.1](https://www.f
 Lancer l'un ou l'autre en mode sudo exemple ci-après
 
 ![](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4609-102-1-7503/screenshot2.png)
-![progressbar](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4612-102-1-7510/screenshot4.png)
+![progressbar](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4612-102-2-7511/screenshot6.png)
 
 ### Boot et démarrage USB
 Bien attendre le méssage final : "**Votre clé Bootable Free-Solutions OS est prête à être booté !!! ENJOY**"
