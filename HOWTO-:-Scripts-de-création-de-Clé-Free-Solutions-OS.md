@@ -10,6 +10,8 @@ Attention : uniquement les clés [Sandisk Ultrafit 32GB - USB 3.1](https://www.f
 
 ### Utilisation 
 
+Après avoir effectué un git clone https://github.com/ClaudeStabile/GREEN_SPIDER, executez l'un des 2 scripts
+
 Lancer l'un ou l'autre en mode sudo exemple ci-après
 
 ![](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4609-102-1-7503/screenshot2.png)
