@@ -5,6 +5,8 @@ Il y a 2 scripts l'un pure bash l'autre kde avec boites de dialogues. Ces script
 Si vous n'êtes pas à l'aise avec Linux et le terminal, songez à acheter une clé Fre-Solutions ici : https://www.free-solutions.ch
 * CreateFSKey.sh
 * KdeCreateFSKey.sh
+* KdeCreateFSKeyZST.sh   (Le plus rapide sous Linux)
+
 
 Attention : uniquement les clés [Sandisk Ultrafit 32GB - USB 3.1](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4611-102-1-7507/20201004_142249.jpg)  fonctionnent correctement. Veuillez si possible vous munir de ce modèle pour un résultat correct. Une sandisk Ultrafit de plus de 32GB fera aussi l'affaire mais seul 32GB seront utilisé
 
