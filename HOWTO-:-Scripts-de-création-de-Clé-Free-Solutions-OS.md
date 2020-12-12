@@ -1,3 +1,9 @@
+### Matériel nécessaire pour fabriquer votre clé
+
+* Une clé Sandisk Ultra fit 32GB ou +
+* Un Linux basé sur Debian : Ubuntu 18.x, 20.x Debian
+* Un PC avec idéalement un port USB3(bleu)
+
 ### Description 
 
 Les scripts proposés permettent de vous créer une clé Free-Solutions à partir d'un Linux debian based Ubuntu, kubuntu, debian etc...
