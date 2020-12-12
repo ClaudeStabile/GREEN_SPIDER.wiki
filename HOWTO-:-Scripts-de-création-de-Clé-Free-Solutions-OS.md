@@ -4,6 +4,8 @@
 * Un Linux basé sur Debian : Ubuntu 18.x, 20.x Debian
 * Un PC avec idéalement un port USB3(bleu)
 
+![Clé USB Sandisk UltraFit 32GB](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadImage/102-3781-214-1438/cleusb32gbsmall.png)
+
 ### Description 
 
 Les scripts proposés permettent de vous créer une clé Free-Solutions à partir d'un Linux debian based Ubuntu, kubuntu, debian etc...
