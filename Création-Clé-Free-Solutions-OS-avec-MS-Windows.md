@@ -1,7 +1,7 @@
 Voici une technique de création de la clé GREEN SPIDER sur environnement Microsoft (W7, W10, etc).
 Télécharger l'utilitaire Rufus. La version portable est suffisante : https://github.com/pbatard/rufus/releases/download/v3.11/rufus-3.11p.exe
 
-Télécharger la distribution Green SPIDER sur votre pc ( nécessite environ 9Go de stockage) : https://www.free-solutions.ch/GREEN_SPIDER/4.0/GREEN_SPIDER_5.0.3.dd.gz |
+Télécharger la distribution Green SPIDER sur votre pc ( nécessite environ 9Go de stockage) : https://www.free-solutions.ch/GREEN_SPIDER/GREEN_SPIDER_RELEASE/GREEN_SPIDER.dd.gz
 
 Brancher votre clé USB de préférence sur un port USB3, elle va être formatée, toutes les données seront supprimées et la distribution Green Spider sera installée.
 Il est recommandé d'utiliser une clé Sandisk ultrafit USB 3.1 32GB minimum pour des performances optimales.
