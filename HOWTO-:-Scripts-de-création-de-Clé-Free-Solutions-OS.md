@@ -2,21 +2,21 @@
 
 * Une clé Sandisk Ultra fit 32GB ou +
 * Un Linux basé sur Debian : Ubuntu 18.x, 20.x Debian
-* Un PC avec idéalement un port USB3(bleu)
+* Un PC avec idéalement un port USB3 (bleu)
 
 ![Clé USB Sandisk UltraFit 32GB](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadImage/102-3781-214-1438/cleusb32gbsmall.png)
 
 ### Description 
 
 Les scripts proposés permettent de vous créer une clé Free-Solutions à partir d'un Linux debian based Ubuntu, kubuntu, debian etc...
-Il y a 2 scripts l'un pure bash l'autre kde avec boites de dialogues. Ces scripts ne font que fabriquer un clé à partir de l'image .dd.gz Free-Solutions OS. L'utilisation est à vos risques et périls
-Si vous n'êtes pas à l'aise avec Linux et le terminal, songez à acheter une clé Fre-Solutions ici : https://www.free-solutions.ch
+Il y a 2 scripts l'un pure bash l'autre kde avec boites de dialogues. Ces scripts ne font que fabriquer une clé à partir de l'image .dd.gz Free-Solutions OS. L'utilisation est à vos risques et périls.
+Si vous n'êtes pas à l'aise avec Linux et le terminal, songez à acheter une clé Free-Solutions ici : https://www.free-solutions.ch
 * CreateFSKey.sh
 * KdeCreateFSKey.sh
 * KdeCreateFSKeyZST.sh   (Le plus rapide sous Linux)
 
 
-Attention : uniquement les clés [Sandisk Ultrafit 32GB - USB 3.1](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4611-102-1-7507/20201004_142249.jpg)  fonctionnent correctement. Veuillez si possible vous munir de ce modèle pour un résultat correct. Une sandisk Ultrafit de plus de 32GB fera aussi l'affaire mais seul 32GB seront utilisé
+Attention : uniquement les clés [Sandisk Ultrafit 32GB - USB 3.1](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4611-102-1-7507/20201004_142249.jpg)  fonctionnent correctement. Veuillez si possible vous munir de ce modèle pour un résultat correct. Une sandisk Ultrafit de plus de 32GB fera aussi l'affaire mais seul 32GB seront utilisés.
 
 ### Utilisation 
 
