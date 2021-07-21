@@ -17,8 +17,8 @@ Si vous n'êtes pas à l'aise avec Linux et le terminal, songez à acheter une c
 * KdeCreateFSKeyZST.sh   (Le plus rapide sous Linux)
 
 
-Attention : uniquement les clés [Sandisk Ultrafit 32GB - USB 3.1](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadBody/4611-102-1-7507/20201004_142249.jpg)![Clé Corsair Padlock3 32GB](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/previewBody/4698-102-1-7774/corsairpadlock32gb.jpg)
-![Clé Corsair Voyager 32GB](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/previewBody/4699-102-1-7775/corsair32gb.jpg)  fonctionnent correctement. Veuillez si possible vous munir de ce modèle pour un résultat correct. Une sandisk Ultrafit de plus de 32GB fera aussi l'affaire mais seul 32GB seront utilisés.
+Attention : uniquement les clés [Sandisk Ultrafit 32GB - USB 3.1](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadImage/102-3781-214-1438/cleusb32gbsmall.png) et ! [Clé Corsair Padlock3 32GB](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/previewBody/4698-102-1-7774/corsairpadlock32gb.jpg)
+et ![Clé Corsair Voyager 32GB](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/previewBody/4699-102-1-7775/corsair32gb.jpg)  fonctionnent correctement. Veuillez si possible vous munir de ce modèle pour un résultat correct. Une sandisk Ultrafit de plus de 32GB fera aussi l'affaire mais seul 32GB seront utilisés.
 
 ### Utilisation 
 
