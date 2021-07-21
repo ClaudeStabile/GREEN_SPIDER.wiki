@@ -5,7 +5,8 @@
 * Un PC avec idéalement un port USB3 (bleu)
 
 ![Clé USB Sandisk UltraFit 32GB](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/downloadImage/102-3781-214-1438/cleusb32gbsmall.png)
-![Clé Corsair Padlock3](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/previewBody/4698-102-1-7774/corsairpadlock32gb.jpg)
+![Clé Corsair Padlock3 32GB](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/previewBody/4698-102-1-7774/corsairpadlock32gb.jpg)
+![Clé Corsair Voyager 32GB](https://www.free-solutions.ch/clearspace/servlet/JiveServlet/previewBody/4699-102-1-7775/corsair32gb.jpg)
 ### Description 
 
 Les scripts proposés permettent de vous créer une clé Free-Solutions à partir d'un Linux debian based Ubuntu, kubuntu, debian etc...
