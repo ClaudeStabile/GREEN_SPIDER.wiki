@@ -1,3 +1,5 @@
+Si vous voulez fabriquer un clé Free-Solutions à partir de MS-Windows, voir ce WIKI : 
+
 ### Matériel nécessaire pour fabriquer votre clé
 
 * Une clé Sandisk Ultra fit 32GB ou +
