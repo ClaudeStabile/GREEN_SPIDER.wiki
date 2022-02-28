@@ -1,7 +1,7 @@
 Si vous voulez fabriquer un clé Free-Solutions à partir de MS-Windows, voir ce WIKI : 
 https://github.com/ClaudeStabile/GREEN_SPIDER/wiki/Cr%C3%A9ation-Cl%C3%A9-Free-Solutions-OS-avec-MS-Windows
 
-Matériel nécessaire pour fabriquer votre clé
+### Matériel nécessaire pour fabriquer votre clé
 
 * Une clé Sandisk Ultra fit 32GB ou +
 * Un Linux basé sur Debian : Ubuntu 18.x, 20.x Debian
